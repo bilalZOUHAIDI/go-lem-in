@@ -1,0 +1,33 @@
+﻿# Classic Suurballe diamond: greedy shortest path blocks a second disjoint corridor
+16
+##start
+alpha 0 3
+top1 3 0
+top2 7 0
+mid1 3 3
+mid2 7 3
+bot1 3 6
+bot2 7 6
+##end
+omega 10 3
+alpha-top1
+top1-top2
+top2-omega
+alpha-mid1
+mid1-mid2
+mid2-omega
+alpha-bot1
+bot1-bot2
+bot2-omega
+top1-mid1
+mid2-bot2
+top2-bot1
+
+L1-bot1 L2-mid1 L3-top1
+L1-bot2 L2-mid2 L3-top2 L4-bot1 L5-mid1 L6-top1
+L1-omega L2-omega L3-omega L4-bot2 L5-mid2 L6-top2 L7-bot1 L8-mid1 L9-top1
+L4-omega L5-omega L6-omega L7-bot2 L8-mid2 L9-top2 L10-bot1 L11-mid1 L12-top1
+L7-omega L8-omega L9-omega L10-bot2 L11-mid2 L12-top2 L13-bot1 L14-mid1 L15-top1
+L10-omega L11-omega L12-omega L13-bot2 L14-mid2 L15-top2 L16-bot1
+L13-omega L14-omega L15-omega L16-bot2
+L16-omega

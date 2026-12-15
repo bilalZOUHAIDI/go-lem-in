@@ -1,0 +1,15 @@
+# Basic linear pipeline with one dead-end chamber
+4
+##start
+start 0 2
+roomA 2 2
+roomB 4 2
+roomC 6 2
+dead_spur 2 4
+##end
+end 8 2
+start-roomA
+roomA-roomB
+roomB-roomC
+roomC-end
+roomA-dead_spur

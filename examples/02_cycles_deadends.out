@@ -1,0 +1,43 @@
+﻿# Graph with cycles, dual corridors, and dead-end branches
+12
+##start
+hub 0 4
+n1 2 1
+n2 5 1
+n3 8 1
+s1 2 7
+s2 5 7
+s3 8 7
+cycle_a 4 3
+cycle_b 6 3
+dead_leaf 5 9
+dead_loop1 9 9
+dead_loop2 11 9
+##end
+sink 11 4
+hub-n1
+n1-n2
+n2-n3
+n3-sink
+hub-s1
+s1-s2
+s2-s3
+s3-sink
+n1-cycle_a
+cycle_a-cycle_b
+cycle_b-n2
+n2-s2
+s2-dead_leaf
+s3-dead_loop1
+dead_loop1-dead_loop2
+dead_loop2-s3
+
+L1-n1 L2-s1
+L1-n2 L2-s2 L3-n1 L4-s1
+L1-n3 L2-s3 L3-n2 L4-s2 L5-n1 L6-s1
+L1-sink L2-sink L3-n3 L4-s3 L5-n2 L6-s2 L7-n1 L8-s1
+L3-sink L4-sink L5-n3 L6-s3 L7-n2 L8-s2 L9-n1 L10-s1
+L5-sink L6-sink L7-n3 L8-s3 L9-n2 L10-s2 L11-n1 L12-s1
+L7-sink L8-sink L9-n3 L10-s3 L11-n2 L12-s2
+L9-sink L10-sink L11-n3 L12-s3
+L11-sink L12-sink
